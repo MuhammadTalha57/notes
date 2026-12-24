@@ -1,8 +1,4 @@
 ---
-title: Notes
-tags:
-  - backend
-  - software-engineering
+title: Introduction
 ---
-
-Hi, This is the homepage of my notes.
+Hi, I'm Muhammad Talha. I'm a Software Engineering Senior at NEDUET. This site contains notes which I made when learning new things.
