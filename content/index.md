@@ -1,6 +1,8 @@
 ---
-title: Welcome to Quartz
+title: Notes
+tags:
+  - backend
+  - software-engineering
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Hi, This is the homepage of my notes.
