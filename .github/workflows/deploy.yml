@@ -1,0 +1,50 @@
+name: Deploy site
+on:
+  push:
+    branches: [v5]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Build site
+        if: vars.SITE_ENABLED != 'false'
+        run: |
+          npm ci
+          npx quartz plugin install
+          npx quartz build
+      - name: Build offline page
+        if: vars.SITE_ENABLED == 'false'
+        run: |
+          mkdir -p public
+          echo '<h1>This site is currently offline.</h1>' > public/index.html
+          cp public/index.html public/404.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
