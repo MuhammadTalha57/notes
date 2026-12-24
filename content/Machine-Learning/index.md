@@ -1,5 +1,3 @@
-# Machine Learning
-
 > [!info] Machine Learning is a branch of artificial intelligence that allows computer to perform tasks without being explicitly programmed for every specific task.
 
 Following are the example of tasks carried out by Machine Learning:
