@@ -282,12 +282,12 @@ layout:
     folder:
       exclude:
         - reader-mode
-        - graph
-        - backlinks
+        # - graph
+        # - backlinks
     tag:
       exclude:
         - reader-mode
-        - graph
-        - backlinks
+        # - graph
+        # - backlinks
     canvas: {}
     bases: {}
