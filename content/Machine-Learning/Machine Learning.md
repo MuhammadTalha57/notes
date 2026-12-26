@@ -9,6 +9,5 @@ Following are the example of tasks carried out by Machine Learning:
   
   
 
-
 [[Supervised Learning|Supervised Learning]]
 [[Unsupervised Learning|Unsupervised Learning]]

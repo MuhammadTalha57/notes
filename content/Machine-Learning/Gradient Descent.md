@@ -37,3 +37,5 @@ and keep adjusting like x 10 or x 3 ...
 Plot a graph against num of iterations and cost functions to visualize whether gradient descent is converging or not.
 Also we can set an epsilon value for automatic convergence test as well. If in any iteration the change in cost is $\le \epsilon$ then we can end early.
 
+
+[[Feature Scaling]] helps in speeding up the gradient descent.

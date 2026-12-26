@@ -16,4 +16,3 @@
 
 #### 3. Zero Order Optimization Algorithm
 > Zero-order methods evaluate the objective function directly without calculating gradients. They are used when the loss function is non-differentiable, noisy, or expensive to evaluate (such as hyperparameter tuning).
-

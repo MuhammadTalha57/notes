@@ -10,3 +10,4 @@
 > - Visual inspection
 
 [[Regression|Regression]]
+[[Classification]]
