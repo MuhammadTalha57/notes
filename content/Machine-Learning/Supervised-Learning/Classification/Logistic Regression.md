@@ -27,3 +27,6 @@ Therefore we use the log-loss function which is a convex function and also penal
 
 Here's the simplified cost function:
 ![[logistic-regression-simplified-cost-func.png]]
+
+Interestingly, We get similar derivative for gradient descent though the definition of the function is changed.
+![[gradient-descent-logistic-regression.png]]

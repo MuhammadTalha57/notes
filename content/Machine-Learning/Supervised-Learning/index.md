@@ -9,5 +9,5 @@
 > - Self-driving car
 > - Visual inspection
 
-[[Regression|Regression]]
-[[Classification]]
+[[Machine-Learning/Supervised-Learning/Regression/index|Regression]]
+[[Machine-Learning/Supervised-Learning/Classification/index]]
