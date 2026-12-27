@@ -6,3 +6,8 @@ We say that the model has **low bias** and **high variance**.
 > - High variance means model is oversensitive to small changes and its predictions swing wildly on new data.
 
 ![[overfitting.png]]
+
+#### How to Avoid ?
+1. Collect more training examples.
+2. Adjust selected features.
+3. [[Regularization]]
