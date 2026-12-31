@@ -9,4 +9,4 @@ Sum of Squared Errors is the most popular cost function.
 
 We can use 3d plots and contour plots to visualize the cost function
 
-We usually use [[Optimization Algorithm]] to find model parameters that minimizes the cost function.
+We usually use [[Optimization-Algorithm]] to find model parameters that minimizes the cost function.

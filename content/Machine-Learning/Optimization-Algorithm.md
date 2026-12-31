@@ -4,7 +4,7 @@
 > These methods use only the first derivative (gradient) of the loss function to find the direction of steepest descent.
 
 > [!example]
-> - [[Gradient Descent]]
+> - [[Gradient-Descent]]
 
 
 
